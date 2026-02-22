@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>LOBEN - Site Officiel</title>
+    <meta name="description" content="Bienvenue sur le site officiel de LOBEN. Découvrez notre univers.">
+    <meta name="keywords" content="loben, LOBEN officiel, site loben">
+    <meta name="author" content="LOBEN">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: black;
+            color: white;
+            text-align: center;
+        }
+        header {
+            padding: 80px 20px;
+        }
+        h1 {
+            font-size: 60px;
+            letter-spacing: 10px;
+        }
+        p {
+            font-size: 20px;
+            color: #ccc;
+        }
+        button {
+            padding: 15px 30px;
+            background: white;
+            color: black;
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        footer {
+            margin-top: 100px;
+            padding: 20px;
+            background: #111;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>LOBEN</h1>
+    <p>Bienvenue sur le site officiel de LOBEN</p>
+    <button onclick="alert('Bienvenue chez LOBEN 🔥')">Entrer</button>
+</header>
+
+<footer>
+    © 2026 LOBEN - Tous droits réservés
+</footer>
+
+</body>
+</html>
